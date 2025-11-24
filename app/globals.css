@@ -1,15 +1,53 @@
 @import "tailwindcss";
 
+@theme {
+  /* Colors */
+  --color-navy-900: #0f172a;
+  --color-navy-800: #1e293b;
+  --color-navy-700: #334155;
+
+  --color-gold-500: #fbbf24;
+  --color-gold-400: #fcd34d;
+
+  --color-teal-500: #2dd4bf;
+  --color-teal-400: #5eead4;
+
+  --color-alphaCharcoal: #122620;
+  --color-alphaYellow: #D6AD60;
+  --color-appAccent: #F4EBD0;
+  --color-appBody: #fff;
+  --color-appText: #171717;
+
+  --color-appGray-100: #EBEBEB;
+  --color-appGray-200: #D4D4D4;
+  --color-appGray-300: #828282;
+  --color-appGray-400: #636363;
+  --color-appGray-500: #525252;
+  --color-appGray-600: #242424;
+
+  /* Fonts */
+  --font-sans: Inter, sans-serif;
+  --font-Helvetica: Helvetica, sans-serif;
+  --font-Inter: Inter, sans-serif;
+
+  /* Breakpoints */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1440px;
+}
+
+/* Custom Utilities */
+@utility container {
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+/* Base Styles */
 :root {
   --background: #ffffff;
   --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,5 +60,5 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
 }

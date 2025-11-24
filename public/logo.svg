@@ -1,0 +1,26 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Symbol 1 -->
+  <g id="symbol-1">
+    <!-- Head -->
+    <rect x="8" y="0" width="10" height="6" rx="1" fill="#fbbf24"/>
+    <!-- Vertical Bar -->
+    <rect x="10" y="8" width="6" height="24" rx="1" fill="#fbbf24"/>
+    <!-- Horizontal Bar -->
+    <rect x="1" y="17" width="24" height="6" rx="1" fill="#fbbf24"/>
+  </g>
+
+  <!-- Symbol 2 (Shifted right by 26px) -->
+  <g id="symbol-2" transform="translate(26 0)">
+    <!-- Head -->
+    <rect x="8" y="0" width="10" height="6" rx="1" fill="#fbbf24"/>
+    <!-- Vertical Bar -->
+    <rect x="10" y="8" width="6" height="24" rx="1" fill="#fbbf24"/>
+    <!-- Horizontal Bar -->
+    <rect x="1" y="17" width="24" height="6" rx="1" fill="#fbbf24"/>
+  </g>
+
+  <!-- Text "adaca" -->
+  <text x="60" y="32" font-family="Inter, sans-serif" font-size="28" font-weight="bold" fill="white" letter-spacing="-1">
+    adaca<tspan fill="#fbbf24">.</tspan>
+  </text>
+</svg>
